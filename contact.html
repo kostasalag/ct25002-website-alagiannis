@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Μουσείο - Ελαιοτριβείο Βρανά | Επικοινωνία</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+   
+
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">🏛️ Μουσείο Βρανά</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link text-uppercase" href="index.html"><i class="fas fa-home me-1"></i> Αρχική</a></li>
+                    <li class="nav-item"><a class="nav-link text-uppercase" href="about.html"><i class="fas fa-info-circle me-1"></i> Σχετικά</a></li>
+                    <li class="nav-item"><a class="nav-link active text-uppercase" href="contact.html"><i class="fas fa-envelope me-1"></i> Επικοινωνία</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="py-5 bg-stone">
+        <div class="container">
+            <h2 class="text-center fw-bold title-underlined mb-5">Επικοινωνία & Τοποθεσία</h2>
+            <div class="row g-4 align-items-stretch">
+                
+                <div class="col-md-6">
+                    <div class="p-4 bg-white rounded shadow-sm border h-100">
+                        <h4 class="fw-bold text-olive mb-4"><i class="fas fa-pen-to-square me-2"></i>Στείλτε Μήνυμα</h4>
+                        <form>
+                            <div class="mb-3">
+                                <label class="form-label fw-semibold">Ονοματεπώνυμο</label>
+                                <input type="text" class="form-control" placeholder="π.χ. Ιωάννης Παπαδόπουλος" required>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label fw-semibold">Τηλέφωνο</label>
+                                <input type="tel" class="form-control" placeholder="π.χ. 22510XXXXX" required>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label fw-semibold">Email</label>
+                                <input type="email" class="form-control" placeholder="name@example.com" required>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label fw-semibold">Τοποθεσία / Διεύθυνση</label>
+                                <input type="text" class="form-control" placeholder="π.χ. Παπάδος, Λέσβος" required>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label fw-semibold">Μήνυμα</label>
+                                <textarea class="form-control" rows="4" placeholder="Γράψτε το μήνυμά σας εδώ..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-custom w-100 py-2 fw-bold">Αποστολή</button>
+                        </form>
+                    </div>
+                </div>
+                
+                <div class="col-md-6">
+                    <div class="p-4 bg-white rounded shadow-sm border h-100 d-flex flex-column justify-content-between">
+                        <div>
+                            <h4 class="fw-bold text-olive mb-3"><i class="fas fa-map-location-dot me-2"></i>Ο Χάρτης μας</h4>
+                            <p class="text-muted mb-3"><strong>Διεύθυνση:</strong> Παπάδος, Γέρα, Λέσβος, Τ.Κ. 81106</p>
+                        </div>
+                        
+                        <div class="ratio ratio-4x3 rounded overflow-hidden shadow-sm border mb-3">
+                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3087.051909861611!2d26.44498397658742!3d39.037142938171094!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14b6192a5436d8db%3A0xe487ccfb7b10bb9e!2sMuseum%20-%20Olive%20Press%20Vrana!5e0!3m2!1sel!2sgr!4v1710000000000!5m2!1sel!2sgr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                        </div>
+                        
+                        <div class="text-center py-2 bg-stone rounded">
+                            <span class="d-block text-muted small fw-bold mb-1 text-uppercase">Social Media Μουσείου</span>
+                            <div class="fs-4">
+                                <a href="https://facebook.com" target="_blank" class="text-olive mx-3 social-icon"><i class="fab fa-facebook"></i></a>
+                                <a href="https://instagram.com" target="_blank" class="text-olive mx-3 social-icon"><i class="fab fa-instagram"></i></a>
+                                <a href="https://twitter.com" target="_blank" class="text-olive mx-3 social-icon"><i class="fab fa-x-twitter"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="text-white text-center py-4">
+        <div class="container"><p class="mb-0">© 2026 Μουσείο - Ελαιοτριβείο Βρανά</p></div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
